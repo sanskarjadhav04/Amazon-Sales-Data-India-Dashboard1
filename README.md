@@ -27,3 +27,14 @@ Project Structure
 
 Author
 Sanskar Mahesh Jadhav
+
+Dashboard Preview
+
+Dashboard Overview
+![Dashboard Overview](dashboard/Screenshot%202026-12-21%20210159.png)
+
+Sales Analysis
+![Sales Analysis](dashboard/Screenshot%202026-12-21%20210226.png)
+
+Regional Analysis
+![Regional Analysis](dashboard/Screenshot%202026-12-21%20210235.png)
